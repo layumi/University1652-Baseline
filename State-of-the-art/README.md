@@ -66,8 +66,10 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 |FSRA (k=3)| 84.51 | 86.71 | 88.45 | 83.37 | Ming Dai, Jianhong Hu, Jiedong Zhuang, Enhui Zheng. A Transformer-Based Feature Segmentation and Region Alignment Method For UAV-View Geo-Localization. TCSVT 2022. [[Paper]](https://arxiv.org/pdf/2201.09206.pdf)  [[Code]](https://github.com/dmmm1997/fsra) |
 | + UniGeoRS | 83.82 | 86.21 | 88.59 | 82.78 | Liang, X., Tang, H., Zhang, F., Yuan, S., Hu, C., Zheng, D., & Ma, K. (2026). UniGeoRS: A Unified Benchmark for Tri-view Geo-Localization. CVPR 2026. [[Code]](https://github.com/BIT-MSense/UniGeoRS) |
 |TransFG| 84.01 | 86.31 | 90.16 | 84.61 |  Zhao, H., Ren, K., Yue, T., Zhang, C., & Yuan, S. (2024). TransFG: A Cross-View Geo-Localization of Satellite and UAVs Imagery Pipeline Using Transformer-Based Feature Aggregation and Gradient Guidance. IEEE Transactions on Geoscience and Remote Sensing. |
+|SaLPN (ResNet-50)† | 84.37 | 86.51 | - | - | Chen, Q., Zheng, B., Wang, T., Lu, R., Liu, Y., & Zheng, Z. (2026). Scale-adaptive UAV Geo-localization via Height-aware Partition Learning. ACM MM 2026. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3767308.3835561) [[Code]](https://github.com/C-water/SaLPN) |
 |PAAN | 84.51 | 86.78 | 91.01 | 82.28 | Duc Viet Bui, Masao Kubo, Hiroshi Sato. A Part-aware Attention Neural Network for Cross-view Geo-localization between UAV and Satellite.  Journal of Robotics Networking and Artificial Life 2022 [[Paper]](https://www.researchgate.net/profile/Viet-Bui-9/publication/366091845_A_Part-aware_Attention_Neural_Network_for_Cross-view_Geo-localization_between_UAV_and_Satellite/links/63914181e42faa7e75a6122e/A-Part-aware-Attention-Neural-Network-for-Cross-view-Geo-localization-between-UAV-and-Satellite.pdf) |
 |Swin-B + DWDR | 86.41 | 88.41 | 91.30 | 86.02 | Tingyu W, Zhedong Z, Zunjie Z, Yuhan G, Yi Y, and Chenggang Y. "Learning Cross-view Geo-localization Embeddings via Dynamic Weighted Decorrelation Regularization" IEEE Transactions on Geoscience and Remote Sensing, 2024. [[Paper]](https://ieeexplore.ieee.org/document/10744586) [[Code]](https://github.com/wtyhub/DWDR) |
+|SaLPN (ViT-S)† | 88.19 | 89.79 | - | - | Chen, Q., Zheng, B., Wang, T., Lu, R., Liu, Y., & Zheng, Z. (2026). Scale-adaptive UAV Geo-localization via Height-aware Partition Learning. ACM MM 2026. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3767308.3835561) [[Code]](https://github.com/C-water/SaLPN) |
 |MBF | 89.05 | 90.61 | 93.15| 88.17 | Runzhe Zhu , Mingze Yang , Ling Yin * , Fei Wu and Yuncheng Yang. "UAV’s Status Is Worth Considering: A Fusion Representations Matching Method for Geo-Localization" Sensors [[Code]](https://github.com/Reza-Zhu/MBF) |
 |MCCG| 89.64 | 91.32 | 94.30 | 89.39 | Tianrui Shen, Yingmei Wei, Lai Kang, Shanshan Wan and Yee-Hong Yang. MCCG: A ConvNeXt-based Multiple-Classifier Method for Cross-view Geo-localization. TCSVT 2023 [[Code]](https://github.com/mode-str/crossview) |
 |SDPL | 90.16 |91.64|93.58 |89.45| Quan Chen, Tingyu Wang, Zihao Yang, Haoran Li, Rongfeng Lu and Yaoqi Sun. SDPL: Shifting-dense partition learning for UAV-view geo-localization. TCSVT 2024. [[Paper]](https://ieeexplore.ieee.org/document/10587023) [[Code]](https://github.com/C-water/SDPL_release) |
@@ -95,6 +97,8 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 |(MGS)²-Net | 97.60 | 98.03 | 98.86 | 97.25 | Li, M., He, M., Li, C., Chen, C., Shao, X., & Meng, Z. (2026). (MGS)²-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization (336×336 test). arXiv 2026. [[Paper]](https://arxiv.org/abs/2602.10704) |
 
 * Extra dataset is used. 
+
+†: The method uses additional drone flight height information.
 
 [Multi-weather leaderboard](https://github.com/wtyhub/MuseNet/blob/master/State-of-the-art.md)
 
@@ -173,6 +177,7 @@ Clear weather. Sorted by Drone -> Satellite R@1.
 |FSRA | 68.25 | 73.45 | 83.75 | 76.67 | Ming Dai, Jianhong Hu, Jiedong Zhuang, Enhui Zheng. A Transformer-Based Feature Segmentation and Region Alignment Method For UAV-View Geo-Localization. TCSVT 2022. [[Paper]](https://arxiv.org/pdf/2201.09206.pdf) [[Code]](https://github.com/dmmm1997/fsra) |
 |IFSs | 77.57 | 81.30 | 93.75 | 89.49 | Ge, F., Zhang, Y., Liu, Y., Wang, G., Coleman, S., Kerr, D., & Wang, L. (2024). Multibranch Joint Representation Learning Based on Information Fusion Strategy for Cross-View Geo-Localization. IEEE TGRS, 62: 1-16. |
 |Safe-Net | 81.05 | 84.76 | 97.50 | 86.36 | Lin, J., Luo, Z., Lin, D., Li, S., & Zhong, Z. (2024). A Self-Adaptive Feature Extraction Method for Aerial-View Geo-Localization. IEEE TIP, 34: 126-139. |
+|SaLPN† | 81.92 | 85.23 | - | - | Chen, Q., Zheng, B., Wang, T., Lu, R., Liu, Y., & Zheng, Z. (2026). Scale-adaptive UAV Geo-localization via Height-aware Partition Learning. ACM MM 2026. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3767308.3835561) [[Code]](https://github.com/C-water/SaLPN) |
 |MCCG | 82.22 | 85.47 | 93.75 | 89.72 | Tianrui Shen, Yingmei Wei, Lai Kang, Shanshan Wan and Yee-Hong Yang. MCCG: A ConvNeXt-based Multiple-Classifier Method for Cross-view Geo-localization. TCSVT 2023. [[Code]](https://github.com/mode-str/crossview) |
 |SDPL | 82.95 | 85.82 | 93.75 | 83.75 | Quan Chen, Tingyu Wang, Zihao Yang, Haoran Li, Rongfeng Lu and Yaoqi Sun. SDPL: Shifting-dense partition learning for UAV-view geo-localization. TCSVT 2024. [[Paper]](https://ieeexplore.ieee.org/document/10587023) [[Code]](https://github.com/C-water/SDPL_release) |
 |CCR | 87.08 | 89.55 | 92.50 | 88.54 | Du, H., He, J., & Zhao, Y. (2024). CCR: A Counterfactual Causal Reasoning-Based Method for Cross-View Geo-Localization. IEEE TCSVT, 34(11): 11630-11643. |
@@ -189,6 +194,8 @@ Clear weather. Sorted by Drone -> Satellite R@1.
 |DAC | 96.80 | 97.54 | 97.50 | 94.06 | Xia, P., Wan, Y., Zheng, Z., Zhang, Y., & Deng, J. (2024). Enhancing cross-view geo-localization with domain alignment and scene consistency. TCSVT 2024. [[Paper]](https://ieeexplore.ieee.org/document/10636268) [[Code]](https://github.com/SummerpanKing/DAC) |
 |(MGS)²-Net | 98.45 | 98.78 | 98.75 | 96.50 | Li, M., He, M., Li, C., Chen, C., Shao, X., & Meng, Z. (2026). (MGS)²-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization. [[Paper]](https://arxiv.org/abs/2602.10704) |
 |BGG | 99.30 | 99.46 | 98.75 | 98.22 | Wang, W., Quan, D., Huyan, N., Wang, S., Li, Y., He, P., & Jiao, L. (2026). BGG: Bridging the Geometric Gap between Cross-View Images by Vision Foundation Model Adaptation for Geo-Localization. [[Paper]](https://arxiv.org/abs/2605.10345) |
+
+†: The method uses additional drone flight height information.
 
 
 ### (b) Multi-weather Protocol (150 m)
