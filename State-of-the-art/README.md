@@ -30,7 +30,7 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 
 ## University-1652 Dataset
 
-### Drone <-> Satellite 
+### (a) Drone <-> Satellite (Standard Protocol)
 
 |Methods | R@1 | AP | R@1 | AP | Reference |
 | -------- | ----- | ---- | ---- |  ---- |  ---- |
@@ -102,19 +102,9 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 
 †: The method uses additional drone flight height information.
 
-#### Video Setting (Multi-frame UAV Input)
-
-| Method | Dataset | Setting | #frame | D→S R@1 | D→S AP | S→D R@1 | S→D AP | Reference |
-| -------- | -------- | -------- | ----- | ----- | ---- | ---- | ---- |  ---- |
-| TokenGeo | University-1652 | Standard test split | 14 | 98.57 | 98.85 | 96.01 | 96.82 | Pan, C., Tang, Y., Li, W., & Qin, J. (2027). TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization. AAAI 2027. [[Paper]](https://arxiv.org/abs/2612.25006) [[Code]](https://github.com/YQtang04/TokenGeo) |
-| Video2BEV | UniV | 45° (Standard test split) | 54 | 96.29 | 96.80 | 96.01 | 96.57 | Ju, H., Huang, S., Liu, S., & Zheng, Z. (2025). Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization. ICCV 2025. [[Paper]](https://arxiv.org/abs/2411.13610) [[Code]](https://github.com/HaoDot/Video2BEV-Open) |
-| Video2BEV | UniV | 30° elevation | 54 | 91.73 | 93.01 | 92.58 | 93.65 | Ju, H., Huang, S., Liu, S., & Zheng, Z. (2025). Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization. ICCV 2025. [[Paper]](https://arxiv.org/abs/2411.13610) [[Code]](https://github.com/HaoDot/Video2BEV-Open) |
-
-Video-setting rows use different benchmarks and are not a same-dataset ranking. TokenGeo is training-free and uses 14 UAV frames. Video2BEV uses all 54 frames in each 2-fps video by default.
-
 [Multi-weather leaderboard](https://github.com/wtyhub/MuseNet/blob/master/State-of-the-art.md)
 
-### Ground <-> Satellite
+### (b) Ground <-> Satellite (Standard Protocol)
 
 | Methods | Training Set | R@1 | AP | R@1 | AP | Reference |
 | -------- | -------- | ----- | ---- | ---- |  ---- |  ---- |
@@ -131,6 +121,16 @@ Video-setting rows use different benchmarks and are not a same-dataset ranking. 
 |VICI| Satellite + Ground | 24.66 | -  | - | - | Zhang, X., Shore, T., Chen, C., Mendez, O., Hadfield, S., & Wshah, S. (2025). VICI: VLM-Instructed Cross-view Image-localisation. ACM MM UAVM Workshop 2025. [[Paper]](https://arxiv.org/pdf/2507.04107)[[Code]](https://github.com/tavisshore/VICI) |
 |VICI| Satellite + Drone + Ground | 27.49 | -  | - | - | |
 |VICI + VLM| Satellite + Drone + Ground | 30.21 | -  | - | - | |
+
+### (c) Video Setting (Multi-frame UAV Input)
+
+| Method | Dataset | Setting | #frame | D→S R@1 | D→S AP | S→D R@1 | S→D AP | Reference |
+| -------- | -------- | -------- | ----- | ----- | ---- | ---- | ---- |  ---- |
+| TokenGeo | University-1652 | Standard test split | 14 | 98.57 | 98.85 | 96.01 | 96.82 | Pan, C., Tang, Y., Li, W., & Qin, J. (2027). TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization. AAAI 2027. [[Paper]](https://arxiv.org/abs/2612.25006) [[Code]](https://github.com/YQtang04/TokenGeo) |
+| Video2BEV | UniV | 45° (Standard test split) | 54 | 96.29 | 96.80 | 96.01 | 96.57 | Ju, H., Huang, S., Liu, S., & Zheng, Z. (2025). Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization. ICCV 2025. [[Paper]](https://arxiv.org/abs/2411.13610) [[Code]](https://github.com/HaoDot/Video2BEV-Open) |
+| Video2BEV | UniV | 30° elevation | 54 | 91.73 | 93.01 | 92.58 | 93.65 | Ju, H., Huang, S., Liu, S., & Zheng, Z. (2025). Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization. ICCV 2025. [[Paper]](https://arxiv.org/abs/2411.13610) [[Code]](https://github.com/HaoDot/Video2BEV-Open) |
+
+Video-setting rows use different benchmarks and are not a same-dataset ranking. TokenGeo is training-free and uses 14 UAV frames. Video2BEV uses all 54 frames in each 2-fps video by default.
 
 
 
