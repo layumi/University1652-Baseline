@@ -97,13 +97,20 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 |SkyPart | 96.47 | 97.77 | 98.43 | 98.24 | Tran, C.-N., Dao-Sy, D.-M., Huynh, T.-K., Pham, P.-H., Nguyen-Lam, P.-Q., & Tran-Thanh, L. (2026). Weather-Robust Cross-View Geo-Localization via Prototype-Based Semantic Part Discovery. NeurIPS 2026. [[Paper]](https://neurips.cc/virtual/2026/poster/148562) [[Code]](https://github.com/chisngyen/SkyPart) |
 |Warp-free (GeoCoM) | 97.42 | 97.84 | 97.72 | 96.40 | Song, Z., Xu, L., Jiang, R., Zhang, Y., Li, K., Zhang, Y., & Guo, Y. (2026). Warp-free Cross-view Geo-Localization via Feature-space Consensus Mining. ECCV 2026. [[Paper]](https://arxiv.org/abs/2608.09321) |
 |(MGS)²-Net | 97.60 | 98.03 | 98.86 | 97.25 | Li, M., He, M., Li, C., Chen, C., Shao, X., & Meng, Z. (2026). (MGS)²-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization (336×336 test). arXiv 2026. [[Paper]](https://arxiv.org/abs/2602.10704) |
-|TokenGeo‡ | 98.57 | 98.85 | 96.01 | 96.82 | Pan, C., Tang, Y., Li, W., & Qin, J. (2027). TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization. AAAI 2027. [[Paper]](https://arxiv.org/abs/2612.25006) [[Code]](https://github.com/YQtang04/TokenGeo) |
 
 * Extra dataset is used. 
 
 †: The method uses additional drone flight height information.
 
-‡: TokenGeo is training-free and uses a 14-frame UAV sequence; its numbers are not directly comparable with single-image methods.
+#### Video Setting (Multi-frame UAV Input)
+
+| Method | Dataset | Setting | #frame | D→S R@1 | D→S AP | S→D R@1 | S→D AP | Reference |
+| -------- | -------- | -------- | ----- | ----- | ---- | ---- | ---- |  ---- |
+| TokenGeo | University-1652 | Standard test split | 14 | 98.57 | 98.85 | 96.01 | 96.82 | Pan, C., Tang, Y., Li, W., & Qin, J. (2027). TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization. AAAI 2027. [[Paper]](https://arxiv.org/abs/2612.25006) [[Code]](https://github.com/YQtang04/TokenGeo) |
+| Video2BEV | UniV | 45° elevation | 54 | 96.29 | 96.80 | 96.01 | 96.57 | Ju, H., Huang, S., Liu, S., & Zheng, Z. (2025). Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization. ICCV 2025. [[Paper]](https://arxiv.org/abs/2411.13610) [[Code]](https://github.com/HaoDot/Video2BEV-Open) |
+| Video2BEV | UniV | 30° elevation | 54 | 91.73 | 93.01 | 92.58 | 93.65 | Ju, H., Huang, S., Liu, S., & Zheng, Z. (2025). Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization. ICCV 2025. [[Paper]](https://arxiv.org/abs/2411.13610) [[Code]](https://github.com/HaoDot/Video2BEV-Open) |
+
+Video-setting rows use different benchmarks and are not a same-dataset ranking. TokenGeo is training-free and uses 14 UAV frames. Video2BEV uses all 54 frames in each 2-fps video by default.
 
 [Multi-weather leaderboard](https://github.com/wtyhub/MuseNet/blob/master/State-of-the-art.md)
 
@@ -195,7 +202,6 @@ Clear weather. Sorted by Drone -> Satellite R@1.
 |CDM-Net | 93.78 | 95.16 | 95.25 | 92.24 | Zhou, Xin, Xuerong Yang, and Yanchun Zhang. "CDM-Net: A Framework for Cross-View Geo-Localization With Multimodal Data." TGRS 2025. |
 |QDFL | 93.97 | 95.42 | 98.75 | 95.10 | Hu, S., Shi, Z., Jin, T., & Liu, Y. Query-Driven Feature Learning for Cross-View Geo-Localization. TGRS 2025. |
 |Game4Loc | 94.62 | 95.59 | 93.75 | 93.06 | Ji, Y., He, B., Tan, Z., & Wu, L. (2025). Game4Loc: A UAV Geo-Localization Benchmark from Game Data. AAAI 2025: 3913-3921. |
-|TokenGeo‡ | 95.00 | 95.82 | 98.75 | 99.06 | Pan, C., Tang, Y., Li, W., & Qin, J. (2027). TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization. AAAI 2027. [[Paper]](https://arxiv.org/abs/2612.25006) [[Code]](https://github.com/YQtang04/TokenGeo) |
 |CAMP | 95.40 | 96.38 | 96.25 | 93.69 | Wu, Q., Wan, Y., Zheng, Z., Zhang, Y., Wang, G., & Zhao, Z. (2024). CAMP: A Cross-view Geo-localization Method Using Contrastive Attributes Mining and Position-aware Partitioning. TGRS 2024. [[Paper]](https://ieeexplore.ieee.org/abstract/document/10644040) [[Code]](https://github.com/Mabel0403/CAMP) |
 |MEAN | 95.50 | 96.46 | 97.50 | 94.75 | Chen, Zhongwei, Zhao-Xu Yang, and Hai-Jun Rong. "Multi-level embedding and alignment network with consistency and invariance learning for cross-view geo-localization." TGRS 2025. |
 |SkyPart | 97.25 | 97.90 | 100.00 | 97.36 | Tran, C.-N., Dao-Sy, D.-M., Huynh, T.-K., Pham, P.-H., Nguyen-Lam, P.-Q., & Tran-Thanh, L. (2026). Weather-Robust Cross-View Geo-Localization via Prototype-Based Semantic Part Discovery. NeurIPS 2026. [[Paper]](https://neurips.cc/virtual/2026/poster/148562) [[Code]](https://github.com/chisngyen/SkyPart) |
@@ -204,8 +210,6 @@ Clear weather. Sorted by Drone -> Satellite R@1.
 |BGG | 99.30 | 99.46 | 98.75 | 98.22 | Wang, W., Quan, D., Huyan, N., Wang, S., Li, Y., He, P., & Jiao, L. (2026). BGG: Bridging the Geometric Gap between Cross-View Images by Vision Foundation Model Adaptation for Geo-Localization. [[Paper]](https://arxiv.org/abs/2605.10345) |
 
 †: The method uses additional drone flight height information.
-
-‡: TokenGeo is training-free and uses a 14-frame UAV sequence; its numbers are not directly comparable with single-image methods.
 
 
 ### (b) Multi-weather Protocol (150 m)
